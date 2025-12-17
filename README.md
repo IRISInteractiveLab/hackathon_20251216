@@ -38,8 +38,8 @@ Vous pouvez l’utiliser pour :
 - Débloquer un problème que vous ne comprenez pas
 
 Vous pouvez :
-- Écrire du code
-- Ne pas en écrire ... mais ce n'est pas le but
+- Écrire du code ... mais ce n'est pas le but
+- Ne pas en écrire
 - Copier, adapter, jeter, recommencer
 
 Tout est autorisé, sauf rester bloqué.
