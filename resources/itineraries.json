@@ -1,0 +1,534 @@
+{
+    "data": {
+        "plan": {
+            "itineraries": [
+                {
+                    "duration": 1663,
+                    "legs": [
+                        {
+                            "mode": "WALK",
+                            "from": {
+                                "name": "Origin",
+                                "lat": 49.174,
+                                "lon": -0.355
+                            },
+                            "to": {
+                                "name": "Destination",
+                                "lat": 49.184,
+                                "lon": -0.369
+                            },
+                            "startTime": 1759215600000,
+                            "endTime": 1759217263000,
+                            "trip": null,
+                            "legGeometry": {
+                                "length": 176,
+                                "points": "qickHbjdAOyBHKGq@CUBECCE?AEC?A?CAG?A?IFGKAA?ACCIHSLCI??C@A@?ASECM?AACA@OHGDGDKDEBADCBADC@ABC@AD?H??@?ABAD?HCX?JAR?BANEx@CX??Cf@En@?LALGbACl@CDEz@?D@@@BAFANAH?BI@EBSZKTEF?DaAdBCHCBABA@?D?DAD?@CDA@Sd@EH?B??C@A@MV_DfGKP]p@aBzCeAjBA@A?I@M?U\\W`@DNC@?BC?CDe@`AA@CDEHS^g@|@EFEFABEF]n@EJCDa@v@CD]l@?@@@EFAHABGJGLA@NR?F?F@@JN[j@EFQPOVQXa@l@qAtBQTGHKLIJMLIH?@eAdASREDCDA@a@`@EDMLEN?P@zAB|AIBo@VoEpB{@tAu@nAEICCCG]a@"
+                            },
+                            "intermediateStops": null
+                        }
+                    ]
+                },
+                {
+                    "duration": 1222,
+                    "legs": [
+                        {
+                            "mode": "WALK",
+                            "from": {
+                                "name": "Origin",
+                                "lat": 49.174,
+                                "lon": -0.355
+                            },
+                            "to": {
+                                "name": "Quai Hamelin",
+                                "lat": 49.177032,
+                                "lon": -0.354068
+                            },
+                            "startTime": 1759215748000,
+                            "endTime": 1759216200000,
+                            "trip": null,
+                            "legGeometry": {
+                                "length": 83,
+                                "points": "qickHbjdAOyBHKGq@CUBECCE?AEC?A?CAAMIEKGEAICCAUGE@E?CAEEGDE@A@C@MHGBIDAG?AAA?EAA???C?AAEAEAGA?C@EDC?A@WJCAIDABEBC@IDg@PQHEBC??@GBIBC@CBC?C@KDQFIB[LWLMHMHEDA@CBABABCB??ABIFEMi@}ACB"
+                            },
+                            "intermediateStops": null
+                        },
+                        {
+                            "mode": "BUS",
+                            "from": {
+                                "name": "Quai Hamelin",
+                                "lat": 49.177032,
+                                "lon": -0.354068
+                            },
+                            "to": {
+                                "name": "Ecuyère",
+                                "lat": 49.181892,
+                                "lon": -0.366733
+                            },
+                            "startTime": 1759216200000,
+                            "endTime": 1759216680000,
+                            "trip": {
+                                "tripHeadsign": null,
+                                "stops": [
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:queb01:ATOUMOD029",
+                                        "name": "Palais des Sports",
+                                        "lat": 49.171844,
+                                        "lon": -0.385932
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:pexn01:ATOUMOD029",
+                                        "name": "Zénith",
+                                        "lat": 49.172375,
+                                        "lon": -0.380467
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:lyma11:ATOUMOD029",
+                                        "name": "Lycée Malherbe",
+                                        "lat": 49.176517,
+                                        "lon": -0.371031
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:hdvc02:ATOUMOD029",
+                                        "name": "Hôtel de Ville Quai 2",
+                                        "lat": 49.181454,
+                                        "lon": -0.370537
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:demo:ATOUMOD029",
+                                        "name": "Demolombe",
+                                        "lat": 49.182713,
+                                        "lon": -0.366157
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:stasb01:ATOUMOD029",
+                                        "name": "Place de la République",
+                                        "lat": 49.1823,
+                                        "lon": -0.363656
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:chdc01:ATOUMOD029",
+                                        "name": "Château",
+                                        "lat": 49.184406,
+                                        "lon": -0.360845
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:tlx2:ATOUMOD029",
+                                        "name": "Tour Leroy",
+                                        "lat": 49.184208,
+                                        "lon": -0.358402
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:pc02:ATOUMOD029",
+                                        "name": "Place Courtonne",
+                                        "lat": 49.183895,
+                                        "lon": -0.356731
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:qulo02:ATOUMOD029",
+                                        "name": "Quai de la Londe",
+                                        "lat": 49.18331,
+                                        "lon": -0.35404
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:pril01:ATOUMOD029",
+                                        "name": "Bibliothèque",
+                                        "lat": 49.181786,
+                                        "lon": -0.350334
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:biat01:ATOUMOD029",
+                                        "name": "Presqu'Île",
+                                        "lat": 49.181156,
+                                        "lon": -0.348765
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:rorn12:ATOUMOD029",
+                                        "name": "Gare - Rives de l'Orne",
+                                        "lat": 49.178513,
+                                        "lon": -0.350854
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:quha11:ATOUMOD029",
+                                        "name": "Quai Hamelin",
+                                        "lat": 49.177032,
+                                        "lon": -0.354068
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:pl3601:ATOUMOD029",
+                                        "name": "Place du 36ème",
+                                        "lat": 49.177956,
+                                        "lon": -0.355885
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:sj01:ATOUMOD029",
+                                        "name": "Saint-Jean Eglise",
+                                        "lat": 49.18083,
+                                        "lon": -0.358381
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:th32:ATOUMOD029",
+                                        "name": "Théâtre Quai 3",
+                                        "lat": 49.180508,
+                                        "lon": -0.363054
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:ecuy01:ATOUMOD029",
+                                        "name": "Ecuyère",
+                                        "lat": 49.181892,
+                                        "lon": -0.366733
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:cons02:ATOUMOD029",
+                                        "name": "Hôtel de Ville Quai 3",
+                                        "lat": 49.18014,
+                                        "lon": -0.371002
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:lyma12:ATOUMOD029",
+                                        "name": "Lycée Malherbe",
+                                        "lat": 49.17582,
+                                        "lon": -0.371241
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:pexn02:ATOUMOD029",
+                                        "name": "Zénith",
+                                        "lat": 49.172512,
+                                        "lon": -0.380337
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:queb01:ATOUMOD029",
+                                        "name": "Palais des Sports",
+                                        "lat": 49.171844,
+                                        "lon": -0.385932
+                                    }
+                                ]
+                            },
+                            "legGeometry": {
+                                "length": 136,
+                                "points": "i{ckHxcdA??n@jBFLONKJa@d@e@d@G@KHCCCAEAE?E@CBCBABCDAH?F?FMTIL]f@GFOP????KJKJABIFuB|BWVGH}AbBQNQRcAdAg@h@STQFMDOFWBE@WBU@I@??HATAVCDAVCNGLEPGRUf@i@bAeAPSHTRj@v@|BJZf@x@DHrAzB@JBJBVCJ?TBNTf@MTcB`DEDKLKHIFA@UTWVCB?BEHg@fAILWl@_@z@CBC?CBGDC\\?JAJ?b@?JAFCDCFEFONOPKH[e@Qa@Sk@??Rj@P`@Zd@Xf@LPNVNVMRa@t@OPOVs@fAoAtBQRCBQTKLUT?@yAvAEFGD]^"
+                            },
+                            "intermediateStops": [
+                                {
+                                    "gtfsId": "caen:FR:14118:ZE:pl3601:ATOUMOD029",
+                                    "name": "Place du 36ème",
+                                    "lat": 49.177956,
+                                    "lon": -0.355885
+                                },
+                                {
+                                    "gtfsId": "caen:FR:14118:ZE:sj01:ATOUMOD029",
+                                    "name": "Saint-Jean Eglise",
+                                    "lat": 49.18083,
+                                    "lon": -0.358381
+                                },
+                                {
+                                    "gtfsId": "caen:FR:14118:ZE:th32:ATOUMOD029",
+                                    "name": "Théâtre Quai 3",
+                                    "lat": 49.180508,
+                                    "lon": -0.363054
+                                }
+                            ]
+                        },
+                        {
+                            "mode": "WALK",
+                            "from": {
+                                "name": "Ecuyère",
+                                "lat": 49.181892,
+                                "lon": -0.366733
+                            },
+                            "to": {
+                                "name": "Destination",
+                                "lat": 49.184,
+                                "lon": -0.369
+                            },
+                            "startTime": 1759216680000,
+                            "endTime": 1759216970000,
+                            "trip": null,
+                            "legGeometry": {
+                                "length": 14,
+                                "points": "yydkHbsfA??QhA??KfD?Fo@VoEpB{@tAu@nAEICCCG]a@"
+                            },
+                            "intermediateStops": null
+                        }
+                    ]
+                },
+                {
+                    "duration": 1020,
+                    "legs": [
+                        {
+                            "mode": "WALK",
+                            "from": {
+                                "name": "Origin",
+                                "lat": 49.174,
+                                "lon": -0.355
+                            },
+                            "to": {
+                                "name": "Quai Meslin",
+                                "lat": 49.17616,
+                                "lon": -0.35416
+                            },
+                            "startTime": 1759215989000,
+                            "endTime": 1759216320000,
+                            "trip": null,
+                            "legGeometry": {
+                                "length": 67,
+                                "points": "qickHbjdAOyBHKGq@CUBECCE?AEC?A?CAAMIEKGEAICCAUGE@E?CAEEGDE@A@C@MHGBIDAG?AAA?EAA???C?AAEAEAGA?C@EDC?A@WJCAIDABEBC@IDg@PQHEBC??@GBIBC@CBC?C@KDQF?@"
+                            },
+                            "intermediateStops": null
+                        },
+                        {
+                            "mode": "BUS",
+                            "from": {
+                                "name": "Quai Meslin",
+                                "lat": 49.17616,
+                                "lon": -0.35416
+                            },
+                            "to": {
+                                "name": "Place Saint-Martin",
+                                "lat": 49.183834,
+                                "lon": -0.369921
+                            },
+                            "startTime": 1759216320000,
+                            "endTime": 1759216920000,
+                            "trip": {
+                                "tripHeadsign": null,
+                                "stops": [
+                                    {
+                                        "gtfsId": "caen:FR:14437:ZE:mocc01:ATOUMOD029",
+                                        "name": "Mondeville Centre Commercial",
+                                        "lat": 49.1642,
+                                        "lon": -0.294805
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14437:ZE:zimo01:ATOUMOD029",
+                                        "name": "Mondeville ZI",
+                                        "lat": 49.16501,
+                                        "lon": -0.309529
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14437:ZE:robo01:ATOUMOD029",
+                                        "name": "Robert Bosch",
+                                        "lat": 49.166492,
+                                        "lon": -0.313951
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14437:ZE:ccou01:ATOUMOD029",
+                                        "name": "Charles de Coulomb",
+                                        "lat": 49.167675,
+                                        "lon": -0.317543
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14437:ZE:rtpa01:ATOUMOD029",
+                                        "name": "Route de Paris",
+                                        "lat": 49.170048,
+                                        "lon": -0.323868
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14437:ZE:mafo01:ATOUMOD029",
+                                        "name": "Maurice Fouques",
+                                        "lat": 49.171696,
+                                        "lon": -0.328739
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:bart11:ATOUMOD029",
+                                        "name": "Barthou",
+                                        "lat": 49.1724,
+                                        "lon": -0.330859
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:edro01:ATOUMOD029",
+                                        "name": "Edmond Rostand",
+                                        "lat": 49.17437,
+                                        "lon": -0.333759
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:delu01:ATOUMOD029",
+                                        "name": "Demi-Lune",
+                                        "lat": 49.17484,
+                                        "lon": -0.338471
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:ruau01:ATOUMOD029",
+                                        "name": "Rue d'Auge",
+                                        "lat": 49.17484,
+                                        "lon": -0.343669
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:gasn11:ATOUMOD029",
+                                        "name": "Gare SNCF",
+                                        "lat": 49.17554,
+                                        "lon": -0.349328
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:qume01:ATOUMOD029",
+                                        "name": "Quai Meslin",
+                                        "lat": 49.17616,
+                                        "lon": -0.35416
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:pl3601:ATOUMOD029",
+                                        "name": "Place du 36ème",
+                                        "lat": 49.177956,
+                                        "lon": -0.355885
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:sj01:ATOUMOD029",
+                                        "name": "Saint-Jean Eglise",
+                                        "lat": 49.18083,
+                                        "lon": -0.358381
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:th32:ATOUMOD029",
+                                        "name": "Théâtre Quai 3",
+                                        "lat": 49.180508,
+                                        "lon": -0.363054
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:ciga02:ATOUMOD029",
+                                        "name": "Espace Gardin",
+                                        "lat": 49.179676,
+                                        "lon": -0.365714
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:hdvc02:ATOUMOD029",
+                                        "name": "Hôtel de Ville Quai 2",
+                                        "lat": 49.181454,
+                                        "lon": -0.370537
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:plsm02:ATOUMOD029",
+                                        "name": "Place Saint-Martin",
+                                        "lat": 49.183834,
+                                        "lon": -0.369921
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:plca02:ATOUMOD029",
+                                        "name": "Place du Canada",
+                                        "lat": 49.185562,
+                                        "lon": -0.371713
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:stni02:ATOUMOD029",
+                                        "name": "Saint-Nicolas",
+                                        "lat": 49.18415,
+                                        "lon": -0.375424
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:chga02:ATOUMOD029",
+                                        "name": "Lycée de Gaulle",
+                                        "lat": 49.184433,
+                                        "lon": -0.378826
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:podo02:ATOUMOD029",
+                                        "name": "Poilus d'Orient",
+                                        "lat": 49.185158,
+                                        "lon": -0.382897
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:codu12:ATOUMOD029",
+                                        "name": "Collège Dunois",
+                                        "lat": 49.186523,
+                                        "lon": -0.386878
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:stoc02:ATOUMOD029",
+                                        "name": "Stockholm",
+                                        "lat": 49.188877,
+                                        "lon": -0.389718
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:leme02:ATOUMOD029",
+                                        "name": "Le Méridien",
+                                        "lat": 49.191055,
+                                        "lon": -0.392001
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:char02:ATOUMOD029",
+                                        "name": "Molière",
+                                        "lat": 49.1924,
+                                        "lon": -0.394088
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:coty22:ATOUMOD029",
+                                        "name": "Coty",
+                                        "lat": 49.19157,
+                                        "lon": -0.398159
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:berr02:ATOUMOD029",
+                                        "name": "Berry",
+                                        "lat": 49.192608,
+                                        "lon": -0.399998
+                                    },
+                                    {
+                                        "gtfsId": "caen:FR:14118:ZE:bour04:ATOUMOD029",
+                                        "name": "Chemin Vert",
+                                        "lat": 49.193768,
+                                        "lon": -0.401895
+                                    }
+                                ]
+                            },
+                            "legGeometry": {
+                                "length": 137,
+                                "points": "yuckHdedAo@VKFMJOLWVYZa@d@q@t@CGEEG?EAE?EBABCDCN?J@H@Fw@v@]`@CB??ONo@t@qAvAUTwBzBqCrCWRIBWDYDm@@Q@?@??Y@YFMHIFWT[^qCzCbH~OXx@Rh@JX??BDFNPb@Zj@NTVd@j@bAb@p@Vd@Xf@LTFLC@ABABAD?D@Di@n@MVGRIZAF?B??EPMz@Ox@WbB_@zBWvAm@tDSjAETIHIXITCFIHGBE@M?GAG@E@EBGFELCHAP?NIRGPMRMTABCD??A@EFGBOBK?SCIFE?G?AGAECCEAC@C@ADAD?DYVMLeBbBi@w@aAyAm@}@CQAEy@kAAC"
+                            },
+                            "intermediateStops": [
+                                {
+                                    "gtfsId": "caen:FR:14118:ZE:pl3601:ATOUMOD029",
+                                    "name": "Place du 36ème",
+                                    "lat": 49.177956,
+                                    "lon": -0.355885
+                                },
+                                {
+                                    "gtfsId": "caen:FR:14118:ZE:sj01:ATOUMOD029",
+                                    "name": "Saint-Jean Eglise",
+                                    "lat": 49.18083,
+                                    "lon": -0.358381
+                                },
+                                {
+                                    "gtfsId": "caen:FR:14118:ZE:th32:ATOUMOD029",
+                                    "name": "Théâtre Quai 3",
+                                    "lat": 49.180508,
+                                    "lon": -0.363054
+                                },
+                                {
+                                    "gtfsId": "caen:FR:14118:ZE:ciga02:ATOUMOD029",
+                                    "name": "Espace Gardin",
+                                    "lat": 49.179676,
+                                    "lon": -0.365714
+                                },
+                                {
+                                    "gtfsId": "caen:FR:14118:ZE:hdvc02:ATOUMOD029",
+                                    "name": "Hôtel de Ville Quai 2",
+                                    "lat": 49.181454,
+                                    "lon": -0.370537
+                                }
+                            ]
+                        },
+                        {
+                            "mode": "WALK",
+                            "from": {
+                                "name": "Place Saint-Martin",
+                                "lat": 49.183834,
+                                "lon": -0.369921
+                            },
+                            "to": {
+                                "name": "Destination",
+                                "lat": 49.184,
+                                "lon": -0.369
+                            },
+                            "startTime": 1759216920000,
+                            "endTime": 1759217009000,
+                            "trip": null,
+                            "legGeometry": {
+                                "length": 15,
+                                "points": "}eekH`ggA@EIMCCBGBEAIBMBEACKKEICCCG]a@"
+                            },
+                            "intermediateStops": null
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

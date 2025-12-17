@@ -1,0 +1,61 @@
+query {
+  plan(
+    from: { lat: 49.174, lon: -0.355 }  # Gare de Caen
+    to: { lat: 49.184, lon: -0.369 }    # Mairie de Caen
+    date: "2025-10-01"
+    time: "11:00"
+    transportModes: [{ mode: TRANSIT }]
+    arriveBy: true
+  ) {
+    itineraries {
+      duration
+      legs {
+        mode
+        from {
+            name
+            lat
+            lon
+        }
+        to {
+            name
+            lat
+            lon
+        }
+        startTime
+        endTime
+        legGeometry {
+          length
+          points
+        }
+        route {
+            gtfsId
+            id
+            longName
+            shortName
+            color
+            textColor
+            mode
+            patterns {
+                code
+                headsign
+            }
+        }
+        intermediateStops {
+            gtfsId
+            name
+            lat
+            lon
+            routes {
+                gtfsId
+                id
+                longName
+                shortName
+                color
+                textColor
+                mode
+            }
+        }
+      }
+    }
+  }
+}
